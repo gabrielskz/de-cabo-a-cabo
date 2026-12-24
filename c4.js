@@ -239,7 +239,7 @@ A maior parte do tráfego é cifrada. Para ver dentro, o firewall faz **inspeç�
 4. Para a "qualquer-qualquer": veja nos logs o que ela realmente carrega, crie regras específicas acima e acompanhe o contador cair até zero.
 5. Toda regra nova nasce com dono, motivo e, se temporária, **data de validade**.
 
-> Na prática: No laboratório, instale o **OPNsense** ou o **pfSense** e reproduza as três missões do simulador com VMs de verdade. É a etapa 8 do Laboratório real.
+> Na prática: No laboratório, instale o **OPNsense** ou o **pfSense** e reproduza as três missões do simulador com VMs de verdade. É a etapa 8 do Laboratório real, que vem logo depois desta aula na trilha.
 `,
 fey: ['Como você eliminaria, com segurança, uma regra "qualquer para qualquer, permitir" de um firewall em produção?', 'Não apago direto. Ligo o log nela e observo por algumas semanas para descobrir que fluxos reais dependem dela. Para cada fluxo legítimo, crio uma regra específica acima, com origem, destino, serviço e dono. Conforme os fluxos passam a casar nas novas, o contador da regra ampla cai. Quando zera, desativo em uma janela combinada, com plano de volta, e só depois de um período removo.'],
 quiz: [

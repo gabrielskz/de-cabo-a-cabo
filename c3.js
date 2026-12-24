@@ -514,7 +514,7 @@ repadmin /replsummary
 dcdiag /v
 ~~~
 
-> Na prática: Este é o módulo para abrir o **Laboratório real**. As etapas 1 a 6 constroem exatamente este domínio em máquinas virtuais no seu PC. Faça sem pressa. Quem montou um domínio com as próprias mãos conversa de outro jeito em uma entrevista.
+> Na prática: Ao concluir esta aula, o **Laboratório real** entra na sua trilha. As etapas 1 a 6 constroem exatamente este domínio em máquinas virtuais no seu PC. Faça sem pressa. Quem montou um domínio com as próprias mãos conversa de outro jeito em uma entrevista.
 `,
 fey: ['Marina entrou no grupo que dá acesso à pasta do Financeiro, mas continua recebendo acesso negado. O que você explica e o que faz?', 'A lista de grupos vai dentro do tíquete Kerberos, emitido no login. O tíquete atual foi criado antes da mudança e não contém o grupo novo. Peço para ela sair e entrar de novo no Windows. Se persistir, confiro com whoami /groups se o grupo aparece, se as permissões NTFS e do compartilhamento incluem esse grupo e se há uma negação explícita.'],
 quiz: [

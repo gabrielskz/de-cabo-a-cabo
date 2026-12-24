@@ -248,7 +248,7 @@ VLAN nova sem IP automático enquanto as outras funcionam? Verifique primeiro o 
 
 > Cuidado: Um roteador doméstico ligado na LAN pela porta errada responde DHCP mais rápido que o seu servidor e entrega o gateway dele. Os PCs param em grupos aleatórios. Descubra com [[ipconfig /all]] olhando "Servidor DHCP". A prevenção é o **DHCP snooping** no switch, que você vai configurar no módulo 14.
 
-> Na prática: Rode [[ipconfig /all]] e anote "Concessão Obtida" e "Concessão Expira". Calcule quando o seu PC vai tentar renovar. Depois resolva o primeiro chamado da aba Chamados.
+> Na prática: Rode [[ipconfig /all]] e anote "Concessão Obtida" e "Concessão Expira". Calcule quando o seu PC vai tentar renovar. Quando concluir esta aula, o seu primeiro chamado aparece como próximo passo.
 `,
 fey: ['O servidor DHCP parou às 9h. Por que às 10h só três pessoas reclamaram e às 17h já são vinte?', 'Quem já tinha concessão continua usando o IP até o prazo acabar. No começo só sentem os que ligaram a máquina, reconectaram ou tinham a concessão perto do fim. Com o tempo, mais concessões vencem e mais máquinas reiniciam sem conseguir renovar, então o número cresce ao longo do dia.'],
 quiz: [
@@ -525,7 +525,7 @@ Prevenção: incluir teste da porta 1433 no roteiro de mudanças.
 
 Compare com "arrumei o firewall". O primeiro mostra um profissional de infraestrutura.
 
-> Na prática: Vá para a aba **Chamados** e resolva os quatro primeiros sem olhar os comandos sugeridos. Para cada um, escreva a hipótese antes de clicar no diagnóstico.
+> Na prática: Ao concluir esta aula, cinco chamados aparecem como próximo passo. Resolva sem olhar os comandos sugeridos. Para cada um, escreva a hipótese antes de clicar no diagnóstico.
 `,
 fey: ['Uma usuária diz que "o sistema está fora". Descreva as suas três primeiras perguntas e os três primeiros testes, com o motivo de cada um.', 'Perguntas: é só com você ou com outros (define o escopo), desde quando e o que mudou (aponta a causa), qual a mensagem exata (mostra a camada). Testes: ipconfig /all para ver se o endereço é válido, ping no servidor para dividir o problema entre rede e serviço, e Test-NetConnection na porta do sistema para separar firewall ou serviço de um erro da aplicação.'],
 quiz: [

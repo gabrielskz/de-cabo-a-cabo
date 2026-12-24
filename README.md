@@ -8,7 +8,7 @@ O nome vem do cabo de rede: ele tem 4 pares de fios, e o curso tem 4 níveis, um
 
 1. Baixe o projeto em **Code > Download ZIP** e extraia a pasta.
 2. Abra o `index.html` no navegador.
-3. Comece pelo módulo 1 e siga na ordem.
+3. Faça sempre o **próximo passo** indicado na tela inicial. A trilha tem 50 passos e traz aulas, chamados, laboratório e provas na hora certa. A revisão do dia e a correção dos erros entram quando são necessárias.
 
 O progresso fica salvo no próprio navegador. Ele não passa para outro navegador ou aparelho e se perde se você limpar os dados de navegação.
 
@@ -37,6 +37,7 @@ O progresso fica salvo no próprio navegador. Ele não passa para outro navegado
 |---|---|
 | `index.html` | Página e estilos |
 | `app.js` | Navegação, progresso, questões, revisão e provas |
+| `trilha.js` | Ordem do curso e escolha do próximo passo |
 | `labs.js` | Simuladores e protocolos animados |
 | `c1.js` a `c4.js` | Aulas de cada nível |
 | `extra.js` | Chamados, laboratório real e consulta rápida |

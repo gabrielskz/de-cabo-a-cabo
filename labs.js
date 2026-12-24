@@ -352,5 +352,5 @@ function chamado(app, i) {
   const vai = terminal(el$('.tt', app), () => 'C:\\>', win(t), 'Microsoft Windows [ambiente simulado]');
   el$$('.chips button', app).forEach(b => b.onclick = () => vai(b.textContent));
   const O = mistura(t.op); el$('.op-s', app).innerHTML = O.map((o, k) => `<button type="button" class="op" data-k="${k}">${esc(o)}</button>`).join('');
-  el$$('.op', app).forEach(b => b.onclick = () => { const ok = O[+b.dataset.k] === t.op[0]; b.classList.add(ok ? 'c' : 'e'); b.disabled = true; if (ok) { el$$('.op', app).forEach(x => x.disabled = true); set('T-' + t.id, 1); } el$('.ex', app).innerHTML = ok ? `<p><strong>Diagnóstico certo.</strong> ${inl(t.ex)}</p><p>${TICKETS[i + 1] ? `<a class="btn p" href="#chamado-${i + 2}">Próximo chamado</a>` : '<a class="btn p" href="#chamados">Voltar à lista</a>'}</p>` : `<p><strong>As evidências não sustentam isso.</strong> ${inl(t.dica)}</p>`; });
+  el$$('.op', app).forEach(b => b.onclick = () => { const ok = O[+b.dataset.k] === t.op[0]; b.classList.add(ok ? 'c' : 'e'); b.disabled = true; if (ok) { el$$('.op', app).forEach(x => x.disabled = true); set('T-' + t.id, 1); } el$('.ex', app).innerHTML = ok ? `<p><strong>Diagnóstico certo.</strong> ${inl(t.ex)}</p><div data-prox></div>` : `<p><strong>As evidências não sustentam isso.</strong> ${inl(t.dica)}</p>`; });
 }
